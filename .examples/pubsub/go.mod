@@ -3,7 +3,7 @@ module github.com/pjscruggs/slogcp-pubsub/examples/pubsub
 go 1.27.5
 
 require (
-	cloud.google.com/go/pubsub/v2 v2.9.0
+	cloud.google.com/go/pubsub/v2 v2.10.0
 	github.com/pjscruggs/slogcp-pubsub v0.0.0-unpublished
 	github.com/pjscruggs/slogcp/v2 v2.0.5
 	go.opentelemetry.io/otel v1.48.0
