@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	cloud.google.com/go/pubsub/v2 v2.10.0
 	github.com/pjscruggs/slogcp-pubsub v0.0.0-unpublished
-	github.com/pjscruggs/slogcp/v2 v2.0.5
+	github.com/pjscruggs/slogcp/v2 v2.0.6
 	go.opentelemetry.io/otel v1.48.0
 	go.opentelemetry.io/otel/sdk v1.48.0
 	go.opentelemetry.io/otel/trace v1.48.0
